@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>你以為的星座性格分析｜免費星座人格解碼</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="你以為的星座性格分析真的準確嗎？免費參與星座人格解碼，先告訴你你的星座與性格，再讓你自己證明這一切有多準。等揭密時，你會發現...這不僅僅是一個星座測驗">
+  <meta name="keywords" content="星座性格分析,星座測驗,星座分析,星座準確度,人格測試,星座心理學,免費星座分析">
+  <meta name="author" content="星座心理研究團隊">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="你以為的星座性格分析｜免費星座人格解碼">
+  <meta property="og:description" content="你以為的星座性格分析真的準確嗎？免費參與星座人格解碼，先告訴你你的星座與性格，再讓你自己證明這一切有多準。等揭密時，你會發現...這不僅僅是一個星座測驗">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourdomain.com/landing.html">
+  
+  <!-- Canonical -->
+  <link rel="canonical" href="https://yourdomain.com/landing.html">
+  
+  <style>
+    :root {
+      --primary: #6a5acd;
+      --secondary: #9370db;
+      --accent: #ba55d3;
+      --light: #f8f9fa;
+      --dark: #333;
+      --success: #4caf50;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', 'Microsoft JhengHei', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background: linear-gradient(135deg, #0b0b2d 0%, #1a1a4a 50%, #2d1a4a 100%);
+      min-height: 100vh;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    /* Header */
+    header {
+      background: rgba(255, 255, 255, 0.95);
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+    
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+    }
+    
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: var(--primary);
+      text-decoration: none;
+    }
+    
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+    }
+    
+    .nav-links a {
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+    
+    .cta-button {
+      background: linear-gradient(to right, var(--primary), var(--accent));
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+      box-shadow: 0 4px 15px rgba(106, 90, 205, 0.3);
+    }
+    
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(106, 90, 205, 0.4);
+    }
+    
+    /* Hero Section */
+    .hero {
+      padding: 120px 0 80px;
+      text-align: center;
+      color: white;
+    }
+    
+    .hero h1 {
+      font-size: 3.2rem;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(45deg, #fff, #9370db);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    
+    .hero .subtitle {
+      font-size: 1.4rem;
+      margin-bottom: 2rem;
+      opacity: 0.9;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.6;
+    }
+    
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    
+    .btn-primary {
+      background: linear-gradient(45deg, var(--primary), var(--accent));
+      color: white;
+      padding: 1rem 2rem;
+      border: none;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+    
+    .btn-secondary {
+      background: transparent;
+      color: white;
+      padding: 1rem 2rem;
+      border: 2px solid white;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+    
+    .btn-primary:hover, .btn-secondary:hover {
+      transform: translateY(-3px);
+    }
+    
+    /* Mystery Section */
+    .mystery {
+      padding: 80px 0;
+      color: white;
+      text-align: center;
+    }
+    
+    .mystery-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .mystery-text {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      line-height: 1.8;
+    }
+    
+    .highlight {
+      background: linear-gradient(45deg, var(--accent), var(--primary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: bold;
+    }
+    
+    /* Features Section */
+    .features {
+      padding: 80px 0;
+      background: rgba(255, 255, 255, 0.95);
+    }
+    
+    .section-title {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    
+    .section-title h2 {
+      font-size: 2.5rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+    
+    .section-title p {
+      font-size: 1.2rem;
+      color: #666;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    
+    .feature-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-10px);
+    }
+    
+    .feature-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    
+    .feature-card h3 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+      font-size: 1.4rem;
+    }
+    
+    /* How It Works */
+    .how-it-works {
+      padding: 80px 0;
+      color: white;
+      text-align: center;
+    }
+    
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    
+    .step {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 2rem;
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+    }
+    
+    .step-number {
+      background: var(--primary);
+      color: white;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin: 0 auto 1rem;
+    }
+    
+    /* Teaser Section */
+    .teaser {
+      padding: 80px 0;
+      background: rgba(255, 255, 255, 0.95);
+      text-align: center;
+    }
+    
+    .teaser-box {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      padding: 3rem;
+      border-radius: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+      box-shadow: 0 20px 40px rgba(106, 90, 205, 0.3);
+    }
+    
+    .teaser-box h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .teaser-box p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.9;
+    }
+    
+    /* FAQ Section */
+    .faq {
+      padding: 80px 0;
+      color: white;
+    }
+    
+    .faq-grid {
+      max-width: 800px;
+      margin: 3rem auto 0;
+    }
+    
+    .faq-item {
+      background: rgba(255, 255, 255, 0.1);
+      margin-bottom: 1rem;
+      border-radius: 10px;
+      overflow: hidden;
+      backdrop-filter: blur(10px);
+    }
+    
+    .faq-question {
+      padding: 1.5rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+    }
+    
+    .faq-answer {
+      padding: 0 1.5rem 1.5rem;
+      display: none;
+    }
+    
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+    
+    /* Final CTA */
+    .final-cta {
+      padding: 80px 0;
+      text-align: center;
+      color: white;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+    }
+    
+    .final-cta h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    
+    .final-cta p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.9;
+    }
+    
+    /* Footer */
+    footer {
+      background: #1a1a2e;
+      color: white;
+      padding: 60px 0 30px;
+    }
+    
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-bottom: 3rem;
+    }
+    
+    .footer-column h3 {
+      margin-bottom: 1.5rem;
+      color: var(--secondary);
+    }
+    
+    .footer-links {
+      list-style: none;
+    }
+    
+    .footer-links li {
+      margin-bottom: 0.5rem;
+    }
+    
+    .footer-links a {
+      color: #ccc;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    
+    .footer-links a:hover {
+      color: white;
+    }
+    
+    .copyright {
+      text-align: center;
+      padding-top: 2rem;
+      border-top: 1px solid #333;
+      color: #ccc;
+    }
+    
+    /* Loading Overlay */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+    }
+    
+    .loading-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .loading-content {
+      text-align: center;
+      color: white;
+    }
+    
+    .loading-spinner {
+      width: 50px;
+      height: 50px;
+      border: 4px solid rgba(255, 255, 255, 0.3);
+      border-top: 4px solid white;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin: 0 auto 20px;
+    }
+    
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      
+      .hero h1 {
+        font-size: 2.3rem;
+      }
+      
+      .hero .subtitle {
+        font-size: 1.1rem;
+      }
+      
+      .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .btn-primary, .btn-secondary {
+        width: 100%;
+        max-width: 300px;
+        text-align: center;
+      }
+      
+      .teaser-box {
+        padding: 2rem 1.5rem;
+      }
+      
+      .teaser-box h2 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading Overlay -->
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <h3>正在準備您的專屬分析...</h3>
+      <p>系統正在為您生成精準的星座人格解碼報告</p>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="nav-container">
+        <a href="#" class="logo">你以為的星座性格分析</a>
+        <ul class="nav-links">
+          <li><a href="#features">分析特色</a></li>
+          <li><a href="#how-it-works">參與方式</a></li>
+          <li><a href="#faq">常見問題</a></li>
+        </ul>
+        <a href="#final-cta" class="cta-button">立即解碼</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>你以為的星座性格分析</h1>
+      <p class="subtitle">參與我們的深度星座人格解碼，先告訴你你的星座與性格，再讓你自己證明這一切有多準。等揭密時，你會發現...這不僅僅是一個星座測驗</p>
+      <div class="hero-buttons">
+        <button class="btn-primary" onclick="startExperiment()">免費開始分析</button>
+        <a href="#mystery" class="btn-secondary">了解背後秘密</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mystery Section -->
+  <section id="mystery" class="mystery">
+    <div class="container">
+      <div class="mystery-content">
+        <h2 style="margin-bottom: 2rem; font-size: 2.2rem;">你真的了解星座性格分析嗎？</h2>
+        <div class="mystery-text">
+          <p>你是否曾經疑惑：為什麼星座描述總是<span class="highlight">準確得令人驚訝</span>？</p>
+          <p>為什麼你讀到的星座分析，總是能<span class="highlight">完美契合你的性格特質</span>？</p>
+          <p>這背後隱藏著一個<span class="highlight">驚人的心理學現象</span>，一個你可能從未想過的真相。</p>
+          <p style="margin-top: 2rem; font-weight: bold;">參與這個體驗，我們將帶你揭開星座性格分析的神秘面紗...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features">
+    <div class="container">
+      <div class="section-title">
+        <h2>重新認識星座性格分析</h2>
+        <p>這不僅僅是告訴你星座特質，更是讓你理解為什麼這些描述如此準確</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>精準分析</h3>
+          <p>基於專業心理學模型，提供高度個人化的性格解讀</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔍</div>
+          <h3>深度洞察</h3>
+          <p>不僅告訴你星座特質，更解釋為什麼這些描述如此準確</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>科學驗證</h3>
+          <p>所有分析都基於真實的心理學研究和數據支持</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🆓</div>
+          <h3>完全免費</h3>
+          <p>無需付費，立即獲得專業級別的星座人格分析</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="how-it-works">
+    <div class="container">
+      <div class="section-title">
+        <h2>簡單四步，重新認識星座</h2>
+        <p>跟著我們的指引，揭開星座性格分析的真相</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>輸入生日</h3>
+          <p>告訴我們你的出生日期，開始專屬分析</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>性格評估</h3>
+          <p>完成簡短的性格特質問卷</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>查看報告</h3>
+          <p>獲得詳細的星座人格分析報告</p>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <h3>發現真相</h3>
+          <p>了解星座分析背後的驚人原理</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teaser Section -->
+  <section class="teaser">
+    <div class="container">
+      <div class="teaser-box">
+        <h2>準備好重新認識星座了嗎？</h2>
+        <p>數千名參與者在完成分析後表示：「這完全改變了我對星座的看法！」</p>
+        <p>這個體驗將讓你重新思考：為什麼星座性格分析總是如此準確？</p>
+        <button class="btn-primary" onclick="startExperiment()" style="background: white; color: var(--primary); font-size: 1.2rem; padding: 1.2rem 2.5rem;">
+          揭開真相 →
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="faq">
+    <div class="container">
+      <div class="section-title">
+        <h2>常見問題</h2>
+        <p>關於分析的疑問都在這裡解答</p>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <div class="faq-question">
+            這個分析真的免費嗎？
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            完全免費！我們不會收取任何費用，也不需要註冊帳號。
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            分析結果準確嗎？
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            我們的系統基於專業心理學研究開發，大多數參與者都表示分析結果非常準確。完成分析後你會明白為什麼。
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            需要多長時間？
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            整個分析過程大約需要5-7分鐘，包括生日輸入、性格評估和結果查看。
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            會收集我的個人資料嗎？
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            我們只要求出生日期來確定星座，不會收集任何個人身份資訊。所有數據都是匿名的。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section id="final-cta" class="final-cta">
+    <div class="container">
+      <h2>準備好重新認識星座性格分析了嗎？</h2>
+      <p>立即免費參與星座人格深度分析，發現為什麼星座描述總是如此精準</p>
+      <button class="btn-primary" onclick="startExperiment()" style="background: white; color: var(--primary);">開始我的分析 →</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h3>你以為的星座性格分析</h3>
+          <p>一個探索星座與心理學關係的深度分析項目，幫助大家更了解自我認知的形成。</p>
+        </div>
+        <div class="footer-column">
+          <h3>快速連結</h3>
+          <ul class="footer-links">
+            <li><a href="javascript:void(0)" onclick="startExperiment()">開始分析</a></li>
+            <li><a href="#features">分析特色</a></li>
+            <li><a href="#how-it-works">參與方式</a></li>
+            <li><a href="#faq">常見問題</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>心理學資源</h3>
+          <ul class="footer-links">
+            <li><a href="#">自我認知研究</a></li>
+            <li><a href="#">人格心理學</a></li>
+            <li><a href="#">認知偏誤</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>分享分析</h3>
+          <ul class="footer-links">
+            <li><a href="#">分享給朋友</a></li>
+            <li><a href="#">在社群媒體分享</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2024 你以為的星座性格分析 - 心理學探索項目。保留所有權利。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 開始實驗功能
+    function startExperiment() {
+      // 顯示加載畫面
+      const loadingOverlay = document.getElementById('loadingOverlay');
+      loadingOverlay.classList.add('active');
+      
+      // 模擬加載時間
+      setTimeout(() => {
+        // 檢查測驗頁面是否存在
+        const quizPageExists = checkQuizPageExists();
+        
+        if (quizPageExists) {
+          // 跳轉到測驗頁面
+          window.location.href = 'index.html';
+        } else {
+          // 如果測驗頁面不存在，顯示錯誤訊息
+          loadingOverlay.classList.remove('active');
+          alert('抱歉，分析系統暫時無法訪問。請稍後再試。');
+        }
+      }, 2000); // 2秒加載時間
+    }
+    
+    // 檢查測驗頁面是否存在
+    function checkQuizPageExists() {
+      // 這裡可以添加更複雜的檢查邏輯
+      // 目前假設測驗頁面存在
+      return true;
+    }
+    
+    // 直接開始實驗的函數（用於URL參數）
+    function checkUrlParameters() {
+      const urlParams = new URLSearchParams(window.location.search);
+      const autoStart = urlParams.get('start');
+      
+      if (autoStart === 'true') {
+        startExperiment();
+      }
+    }
+    
+    // FAQ 功能
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', () => {
+        const item = question.parentElement;
+        item.classList.toggle('active');
+      });
+    });
+
+    // 平滑滾動
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // 導航欄背景變化
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('header');
+      if (window.scrollY > 100) {
+        header.style.background = 'rgba(255, 255, 255, 0.98)';
+        header.style.boxShadow = '0 2px 30px rgba(0, 0, 0, 0.15)';
+      } else {
+        header.style.background = 'rgba(255, 255, 255, 0.95)';
+        header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.1)';
+      }
+    });
+    
+    // 頁面載入時檢查URL參數
+    document.addEventListener('DOMContentLoaded', function() {
+      checkUrlParameters();
+    });
+  </script>
+</body>
+</html>
